@@ -7812,70 +7812,73 @@ body { background: #f4f6fa; }
 </style></head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7aa368f3">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=15a609e1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<h1 id="%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%A8%D7%92%D7%A9%D7%95%D7%AA-%D7%91%D7%98%D7%A7%D7%A1%D7%98-%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99">סיווג רגשות בטקסט באמצעות בייס נאיבי<a class="anchor-link" href="#%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%A8%D7%92%D7%A9%D7%95%D7%AA-%D7%91%D7%98%D7%A7%D7%A1%D7%98-%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99">¶</a></h1><p>מטלת חובה בלמידת מכונה</p>
-<p>מגיש: דניאל ק׳, ארבע ספרות אחרונות של ת״ז: 0067. הגשה יחידנית.</p>
-<h3 id="1.-%D7%94%D7%91%D7%A2%D7%99%D7%94-%D7%95%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D">1. הבעיה והנתונים<a class="anchor-link" href="#1.-%D7%94%D7%91%D7%A2%D7%99%D7%94-%D7%95%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D">¶</a></h3><p>מטרת העבודה היא לזהות את הרגש שעולה ממשפט באנגלית. המאגר מחולק לשישה רגשות: כעס (<code>anger</code>), פחד (<code>fear</code>), שמחה (<code>joy</code>), אהבה (<code>love</code>), עצב (<code>sadness</code>) והפתעה (<code>surprise</code>). לכל משפט מצורפת תווית רגש אחת. המודל לומד ממשפטים מתויגים ומנסה לחזות את התווית של משפטים בקבוצת הבדיקה. לכן מדובר בלמידה מונחית ובסיווג רב־מחלקתי. הנתונים לקוחים מתוך <a href="https://www.kaggle.com/datasets/praveengovi/emotions-dataset-for-nlp">Emotions dataset for NLP מאת Praveen ב־Kaggle</a>. לצורך הלמידה, כל משפט מומר לספירות מילים בשיטת שק מילים. המסווג הוא בייס נאיבי מולטינומי, שמומש בקוד המחברת.</p>
-<p>האימון מתבסס על <code>train.txt</code> וההערכה על <code>test.txt</code>, בהתאם לחלוקה המקורית. תצורת המודל נקבעה לפני ההערכה ולא שונתה בעקבותיה. מדד האיכות הוא Macro-F1, כנדרש לסיווג רב־מחלקתי.</p>
-<p>התצורה שנבחרה כוללת מילים בודדות, כל אוצר המילים של האימון, <code>alpha=1.0</code> והסתברויות מחלקה שנלמדות מהאימון. העבודה אינה כוללת חיפוש פרמטרים, אימות צולב, איזון מחלקות או הרחבות להסבר תחזיות.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<h1 align="right" dir="rtl" id="%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%A8%D7%92%D7%A9%D7%95%D7%AA-%D7%91%D7%98%D7%A7%D7%A1%D7%98-%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99" style="direction:rtl;text-align:right;line-height:1.8">סיווג רגשות בטקסט באמצעות בייס נאיבי<a class="anchor-link" href="#%D7%A1%D7%99%D7%95%D7%95%D7%92-%D7%A8%D7%92%D7%A9%D7%95%D7%AA-%D7%91%D7%98%D7%A7%D7%A1%D7%98-%D7%91%D7%90%D7%9E%D7%A6%D7%A2%D7%95%D7%AA-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99">¶</a></h1><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">מטלת חובה בלמידת מכונה</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">מגיש: דניאל ק׳, ארבע ספרות אחרונות של ת״ז: 0067. הגשה יחידנית.</p>
+<h3 align="right" dir="rtl" id="1.-%D7%94%D7%91%D7%A2%D7%99%D7%94-%D7%95%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D" style="direction:rtl;text-align:right;line-height:1.8">1. הבעיה והנתונים<a class="anchor-link" href="#1.-%D7%94%D7%91%D7%A2%D7%99%D7%94-%D7%95%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">מטרת העבודה היא לזהות את הרגש שעולה ממשפט באנגלית. המאגר מחולק לשישה רגשות: כעס (<code dir="ltr">anger</code>), פחד (<code dir="ltr">fear</code>), שמחה (<code dir="ltr">joy</code>), אהבה (<code dir="ltr">love</code>), עצב (<code dir="ltr">sadness</code>) והפתעה (<code dir="ltr">surprise</code>). לכל משפט מצורפת תווית רגש אחת. המודל לומד ממשפטים מתויגים ומנסה לחזות את התווית של משפטים בקבוצת הבדיקה. לכן מדובר בלמידה מונחית ובסיווג רב־מחלקתי. הנתונים לקוחים מתוך <a href="https://www.kaggle.com/datasets/praveengovi/emotions-dataset-for-nlp">Emotions dataset for NLP מאת Praveen ב־Kaggle</a>. לצורך הלמידה, כל משפט מומר לספירות מילים בשיטת שק מילים. המסווג הוא בייס נאיבי מולטינומי, שמומש בקוד המחברת.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">האימון מתבסס על <code dir="ltr">train.txt</code> וההערכה על <code dir="ltr">test.txt</code>, בהתאם לחלוקה המקורית. תצורת המודל נקבעה לפני ההערכה ולא שונתה בעקבותיה. מדד האיכות הוא Macro-F1, כנדרש לסיווג רב־מחלקתי.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">התצורה שנבחרה כוללת מילים בודדות, כל אוצר המילים של האימון, <code dir="ltr">alpha=1.0</code> והסתברויות מחלקה שנלמדות מהאימון. העבודה אינה כוללת חיפוש פרמטרים, אימות צולב, איזון מחלקות או הרחבות להסבר תחזיות.</p>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=0dc5d59a">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7f7f65f1">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<h3 id="%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%91%D7%99%D7%A0%D7%94-%D7%9E%D7%9C%D7%90%D7%9B%D7%95%D7%AA%D7%99%D7%AA-%D7%95%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA-%D7%A2%D7%96%D7%A8%D7%94">שימוש בבינה מלאכותית ומקורות עזרה<a class="anchor-link" href="#%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%91%D7%99%D7%A0%D7%94-%D7%9E%D7%9C%D7%90%D7%9B%D7%95%D7%AA%D7%99%D7%AA-%D7%95%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA-%D7%A2%D7%96%D7%A8%D7%94">¶</a></h3><p>תיעוד הסיוע בבינה מלאכותית: [להשלמה בידי המגיש לפני ההגשה: הכלים, מטרות השימוש והפרומפטים בהתאם להנחיות המטלה.]</p>
-<h4 id="%D7%A4%D7%A8%D7%95%D7%9E%D7%A4%D7%98%D7%99%D7%9D-%D7%A9%D7%A0%D7%95%D7%A1%D7%97%D7%95-%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93,-%D7%91%D7%90%D7%99%D7%A9%D7%95%D7%A8-%D7%94%D7%9E%D7%A8%D7%A6%D7%94">פרומפטים שנוסחו בדיעבד, באישור המרצה<a class="anchor-link" href="#%D7%A4%D7%A8%D7%95%D7%9E%D7%A4%D7%98%D7%99%D7%9D-%D7%A9%D7%A0%D7%95%D7%A1%D7%97%D7%95-%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93,-%D7%91%D7%90%D7%99%D7%A9%D7%95%D7%A8-%D7%94%D7%9E%D7%A8%D7%A6%D7%94">¶</a></h4><ol>
-<li><p>תסביר לי בפשטות איך בייס נאיבי עובד ואיך אפשר להשתמש בו כדי לזהות רגש במשפט.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<h3 align="right" dir="rtl" id="%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%91%D7%99%D7%A0%D7%94-%D7%9E%D7%9C%D7%90%D7%9B%D7%95%D7%AA%D7%99%D7%AA-%D7%95%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA-%D7%A2%D7%96%D7%A8%D7%94" style="direction:rtl;text-align:right;line-height:1.8">שימוש בבינה מלאכותית ומקורות עזרה<a class="anchor-link" href="#%D7%A9%D7%99%D7%9E%D7%95%D7%A9-%D7%91%D7%91%D7%99%D7%A0%D7%94-%D7%9E%D7%9C%D7%90%D7%9B%D7%95%D7%AA%D7%99%D7%AA-%D7%95%D7%9E%D7%A7%D7%95%D7%A8%D7%95%D7%AA-%D7%A2%D7%96%D7%A8%D7%94">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">תיעוד הסיוע בבינה מלאכותית: [להשלמה בידי המגיש לפני ההגשה: הכלים, מטרות השימוש והפרומפטים בהתאם להנחיות המטלה.]</p>
+<h4 align="right" dir="rtl" id="%D7%A4%D7%A8%D7%95%D7%9E%D7%A4%D7%98%D7%99%D7%9D-%D7%A9%D7%A0%D7%95%D7%A1%D7%97%D7%95-%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93,-%D7%91%D7%90%D7%99%D7%A9%D7%95%D7%A8-%D7%94%D7%9E%D7%A8%D7%A6%D7%94" style="direction:rtl;text-align:right;line-height:1.8">פרומפטים שנוסחו בדיעבד, באישור המרצה<a class="anchor-link" href="#%D7%A4%D7%A8%D7%95%D7%9E%D7%A4%D7%98%D7%99%D7%9D-%D7%A9%D7%A0%D7%95%D7%A1%D7%97%D7%95-%D7%91%D7%93%D7%99%D7%A2%D7%91%D7%93,-%D7%91%D7%90%D7%99%D7%A9%D7%95%D7%A8-%D7%94%D7%9E%D7%A8%D7%A6%D7%94">¶</a></h4><ol align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">תסביר לי בפשטות איך בייס נאיבי עובד ואיך אפשר להשתמש בו כדי לזהות רגש במשפט.</p>
 </li>
-<li><p>איך הופכים את המשפטים במאגר למספרים שהמודל יכול לעבוד איתם? תראה לי דוגמה עם CountVectorizer.</p>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">איך הופכים את המשפטים במאגר למספרים שהמודל יכול לעבוד איתם? תראה לי דוגמה עם CountVectorizer.</p>
 </li>
-<li><p>למה לומדים את אוצר המילים רק מנתוני האימון? מה קורה כשבנתוני הבדיקה מופיעה מילה חדשה?</p>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">למה לומדים את אוצר המילים רק מנתוני האימון? מה קורה כשבנתוני הבדיקה מופיעה מילה חדשה?</p>
 </li>
-<li><p>מה המשמעות של alpha=1 בקוד שלנו, ולמה צריך את ההחלקה הזאת?</p>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">מה המשמעות של alpha=1 בקוד שלנו, ולמה צריך את ההחלקה הזאת?</p>
 </li>
-<li><p>יצא בעבודה Macro-F1 של בערך 0.5568. איך מסבירים את התוצאה, ומה אפשר ללמוד מזה שבמחלקת הפתעה התקבל אפס?</p>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">יצא בעבודה Macro-F1 של בערך 0.5568. איך מסבירים את התוצאה, ומה אפשר ללמוד מזה שבמחלקת הפתעה התקבל אפס?</p>
 </li>
 </ol>
-<p>מקורות הנתונים וההסברים המקצועיים:</p>
-<ul>
-<li>מסמך המטלה, סילבוס הקורס וחומרי הלימוד בנושא ייצוג טקסט ובייס נאיבי.</li>
-<li><a href="https://www.kaggle.com/datasets/praveengovi/emotions-dataset-for-nlp">מאגר הנתונים לסיווג רגשות</a>.</li>
-<li><a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html">תיעוד הכלי לספירת מילים</a>.</li>
-<li><a href="https://scikit-learn.org/stable/modules/naive_bayes.html#multinomial-naive-bayes">תיעוד בייס נאיבי מולטינומי</a>.</li>
-<li><a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html">תיעוד מדד F1</a>.</li>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">מקורות הנתונים וההסברים המקצועיים:</p>
+<ul align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">מסמך המטלה, סילבוס הקורס וחומרי הלימוד בנושא ייצוג טקסט ובייס נאיבי.</li>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><a href="https://www.kaggle.com/datasets/praveengovi/emotions-dataset-for-nlp">מאגר הנתונים לסיווג רגשות</a>.</li>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><a href="https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.CountVectorizer.html">תיעוד הכלי לספירת מילים</a>.</li>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><a href="https://scikit-learn.org/stable/modules/naive_bayes.html#multinomial-naive-bayes">תיעוד בייס נאיבי מולטינומי</a>.</li>
+<li align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><a href="https://scikit-learn.org/stable/modules/generated/sklearn.metrics.f1_score.html">תיעוד מדד F1</a>.</li>
 </ul>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f78e95d1">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=95a41382">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<h3 id="%D7%A1%D7%91%D7%99%D7%91%D7%AA-%D7%94%D7%A8%D7%A6%D7%94">סביבת הרצה<a class="anchor-link" href="#%D7%A1%D7%91%D7%99%D7%91%D7%AA-%D7%94%D7%A8%D7%A6%D7%94">¶</a></h3><p>אפשר לקרוא את העבודה ואת תוצאותיה ישירות במחברת. להרצה מחדש פותחים אותה ב־Jupyter או ב־Google Colab ומריצים את התאים לפי הסדר. הספריות הדרושות: NumPy, Pandas, SciPy, scikit-learn, Matplotlib ו־IPython. <code>scikit-learn</code> משמשת לייצוג הטקסט ולחישוב מדדי ההערכה. חישוב הסתברויות המודל והחיזוי ממומשים במחברת, ללא שימוש במסווג מוכן.</p>
-<p>הקוד טוען את הנתונים מתיקיית <code>data</code>. אם הקבצים חסרים, הוא מוריד אותם ישירות מ־Kaggle. אין צורך בטוקן אישי עבור ההורדה הציבורית הזו. אם השירות אינו זמין, ניתן להוריד ידנית את המאגר ולהניח את <code>train.txt</code> ו־<code>test.txt</code> בתיקיית <code>data</code>.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<h3 align="right" dir="rtl" id="%D7%A1%D7%91%D7%99%D7%91%D7%AA-%D7%94%D7%A8%D7%A6%D7%94" style="direction:rtl;text-align:right;line-height:1.8">סביבת הרצה<a class="anchor-link" href="#%D7%A1%D7%91%D7%99%D7%91%D7%AA-%D7%94%D7%A8%D7%A6%D7%94">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">אפשר לקרוא את העבודה ואת תוצאותיה ישירות במחברת. להרצה מחדש פותחים אותה ב־Jupyter או ב־Google Colab ומריצים את התאים לפי הסדר. הספריות הדרושות: NumPy, Pandas, SciPy, scikit-learn, Matplotlib ו־IPython. <code dir="ltr">scikit-learn</code> משמשת לייצוג הטקסט ולחישוב מדדי ההערכה. חישוב הסתברויות המודל והחיזוי ממומשים במחברת, ללא שימוש במסווג מוכן.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">הקוד טוען את הנתונים מתיקיית <code dir="ltr">data</code>. אם הקבצים חסרים, הוא מוריד אותם ישירות מ־Kaggle. אין צורך בטוקן אישי עבור ההורדה הציבורית הזו. אם השירות אינו זמין, ניתן להוריד ידנית את המאגר ולהניח את <code dir="ltr">train.txt</code> ו־<code dir="ltr">test.txt</code> בתיקיית <code dir="ltr">data</code>.</p>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3f2c3d91">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=3cc3a259">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8026,20 +8029,21 @@ body { background: #f4f6fa; }
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a143bb8d">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=28f9e073">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<h3 id="%D7%91%D7%93%D7%99%D7%A7%D7%94-%D7%91%D7%A1%D7%99%D7%A1%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D">בדיקה בסיסית של הנתונים<a class="anchor-link" href="#%D7%91%D7%93%D7%99%D7%A7%D7%94-%D7%91%D7%A1%D7%99%D7%A1%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D">¶</a></h3><p>בקובצי הנתונים, כל שורה מכילה משפט באנגלית ואת הרגש שיוחס לו. נקודה־פסיק מפרידה ביניהם. קובץ האימות שמצורף למאגר אינו בשימוש בעבודה זו. קובצי האימון והבדיקה נשמרו כפי שהם, ללא חלוקה מחדש או הוספת דוגמאות בדיקה לאימון.</p>
-<p>לפני האימון נבדקו התפלגות הרגשות והופעות חוזרות של משפטים. הבדיקה נועדה להבין את הרכב המאגר; החלוקה ומספר הדוגמאות בכל מחלקה נשארו כפי שהיו.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<h3 align="right" dir="rtl" id="%D7%91%D7%93%D7%99%D7%A7%D7%94-%D7%91%D7%A1%D7%99%D7%A1%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D" style="direction:rtl;text-align:right;line-height:1.8">בדיקה בסיסית של הנתונים<a class="anchor-link" href="#%D7%91%D7%93%D7%99%D7%A7%D7%94-%D7%91%D7%A1%D7%99%D7%A1%D7%99%D7%AA-%D7%A9%D7%9C-%D7%94%D7%A0%D7%AA%D7%95%D7%A0%D7%99%D7%9D">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">בקובצי הנתונים, כל שורה מכילה משפט באנגלית ואת הרגש שיוחס לו. נקודה־פסיק מפרידה ביניהם. קובץ האימות שמצורף למאגר אינו בשימוש בעבודה זו. קובצי האימון והבדיקה נשמרו כפי שהם, ללא חלוקה מחדש או הוספת דוגמאות בדיקה לאימון.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">לפני האימון נבדקו התפלגות הרגשות והופעות חוזרות של משפטים. הבדיקה נועדה להבין את הרכב המאגר; החלוקה ומספר הדוגמאות בכל מחלקה נשארו כפי שהיו.</p>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cf1c9331">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=f47d9c4c">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8098,21 +8102,22 @@ body { background: #f4f6fa; }
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=45d654e4">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a407f843">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<p>בנתונים המקוריים נמצאו 11 טקסטים שמופיעים גם באימון וגם בבדיקה, ו־31 חזרות על טקסט בתוך האימון. בתוך קבוצת הבדיקה אין טקסטים חוזרים. מכיוון שהחלוקה המקורית נשמרה, 11 מהטקסטים בקבוצת הבדיקה מוכרים למודל מהאימון. יש להביא זאת בחשבון כשמפרשים את הציון. נתוני הבדיקה לא שימשו לכוונון פרמטרים. מספר הדוגמאות שונה בין הרגשות; Macro-F1 נותן לכל רגש משקל שווה למרות ההבדלים האלה.</p>
-<h3 id="2.-%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%A0%D7%99%D7%9D:-%D7%A9%D7%A7-%D7%9E%D7%99%D7%9C%D7%99%D7%9D">2. הנדסת מאפיינים: שק מילים<a class="anchor-link" href="#2.-%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%A0%D7%99%D7%9D:-%D7%A9%D7%A7-%D7%9E%D7%99%D7%9C%D7%99%D7%9D">¶</a></h3><p>כדי להזין משפט למודל, ממירים אותו לווקטור מספרי. לכל מילה באוצר המילים יש עמודה משלה, ובכל עמודה נרשם מספר הופעות המילה במשפט. העיבוד כולל המרה לאותיות קטנות וחילוץ רצפים של אותיות באנגלית. סימני פיסוק ומספרים אינם נכללים במאפיינים. מילים קצרות כמו <code>i</code> ומילות שלילה כמו <code>not</code> נשמרות. אין הסרת מילות עצירה או צמצום מילים לבסיסן.</p>
-<p><code>fit_transform</code> לומד את אוצר המילים מנתוני האימון בלבד. על נתוני הבדיקה מופעל <code>transform</code> עם אותו אוצר מילים; מילים שלא הופיעו באימון אינן מקבלות עמודות חדשות. כל משפט מכיל רק חלק קטן מאוצר המילים. לכן רוב הערכים הם אפסים, והייצוג נשמר במטריצה דלילה שחוסכת מקום בזיכרון. ספירת המילים אינה שומרת את סדר המילים או את ההקשר שלהן.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">בנתונים המקוריים נמצאו 11 טקסטים שמופיעים גם באימון וגם בבדיקה, ו־31 חזרות על טקסט בתוך האימון. בתוך קבוצת הבדיקה אין טקסטים חוזרים. מכיוון שהחלוקה המקורית נשמרה, 11 מהטקסטים בקבוצת הבדיקה מוכרים למודל מהאימון. יש להביא זאת בחשבון כשמפרשים את הציון. נתוני הבדיקה לא שימשו לכוונון פרמטרים. מספר הדוגמאות שונה בין הרגשות; Macro-F1 נותן לכל רגש משקל שווה למרות ההבדלים האלה.</p>
+<h3 align="right" dir="rtl" id="2.-%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%A0%D7%99%D7%9D:-%D7%A9%D7%A7-%D7%9E%D7%99%D7%9C%D7%99%D7%9D" style="direction:rtl;text-align:right;line-height:1.8">2. הנדסת מאפיינים: שק מילים<a class="anchor-link" href="#2.-%D7%94%D7%A0%D7%93%D7%A1%D7%AA-%D7%9E%D7%90%D7%A4%D7%99%D7%99%D7%A0%D7%99%D7%9D:-%D7%A9%D7%A7-%D7%9E%D7%99%D7%9C%D7%99%D7%9D">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">כדי להזין משפט למודל, ממירים אותו לווקטור מספרי. לכל מילה באוצר המילים יש עמודה משלה, ובכל עמודה נרשם מספר הופעות המילה במשפט. העיבוד כולל המרה לאותיות קטנות וחילוץ רצפים של אותיות באנגלית. סימני פיסוק ומספרים אינם נכללים במאפיינים. מילים קצרות כמו <code dir="ltr">i</code> ומילות שלילה כמו <code dir="ltr">not</code> נשמרות. אין הסרת מילות עצירה או צמצום מילים לבסיסן.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><code dir="ltr">fit_transform</code> לומד את אוצר המילים מנתוני האימון בלבד. על נתוני הבדיקה מופעל <code dir="ltr">transform</code> עם אותו אוצר מילים; מילים שלא הופיעו באימון אינן מקבלות עמודות חדשות. כל משפט מכיל רק חלק קטן מאוצר המילים. לכן רוב הערכים הם אפסים, והייצוג נשמר במטריצה דלילה שחוסכת מקום בזיכרון. ספירת המילים אינה שומרת את סדר המילים או את ההקשר שלהן.</p>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=c3197000">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=8f3eaf97">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8247,27 +8252,28 @@ body { background: #f4f6fa; }
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=fdc4a9ce">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=de17994b">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<h3 id="3.-%D7%9E%D7%99%D7%9E%D7%95%D7%A9-%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%94%D7%9C%D7%9E%D7%99%D7%93%D7%94:-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99-%D7%9E%D7%95%D7%9C%D7%98%D7%99%D7%A0%D7%95%D7%9E%D7%99">3. מימוש אלגוריתם הלמידה: בייס נאיבי מולטינומי<a class="anchor-link" href="#3.-%D7%9E%D7%99%D7%9E%D7%95%D7%A9-%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%94%D7%9C%D7%9E%D7%99%D7%93%D7%94:-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99-%D7%9E%D7%95%D7%9C%D7%98%D7%99%D7%A0%D7%95%D7%9E%D7%99">¶</a></h3><p>בייס נאיבי מעריך לאיזה רגש מתאים המשפט על סמך המילים שמופיעות בו. לצורך החישוב הוא מניח אי־תלות בין המילים בהינתן הרגש. בשפה טבעית מילים תלויות זו בזו, ולכן זו הנחה מפשטת של המודל.</p>
-<p>במהלך האימון מחשבים את שכיחות המחלקה ואת שכיחות המילים בתוכה:</p>
-<p>$$P(c)=\frac{N_c}{N}$$</p>
-<p>$$P(w_j\mid c)=\frac{n_{cj}+\alpha}{\sum_k n_{ck}+\alpha V}$$</p>
-<p>כאן $N_c$ הוא מספר משפטי האימון במחלקה, $N$ הוא מספר משפטי האימון הכולל, $n_{cj}$ הוא מספר הופעות המילה $j$ במחלקה, ו־$V$ הוא גודל אוצר המילים. החלקת לפלס עם $\alpha=1$ מונעת הסתברות אפס למילה שלא נצפתה במחלקה מסוימת.</p>
-<p>בחיזוי נבחר את המחלקה בעלת הציון הגבוה ביותר:</p>
-<p>$$\widehat{c}=\arg\max_c\left[\log P(c)+\sum_j x_j\log P(w_j\mid c)\right]$$</p>
-<p>החישוב נעשה בלוגריתמים: במקום להכפיל הסתברויות קטנות מאוד, מחברים את הלוגריתמים שלהן. כך נמנעת תת־זרימה מספרית. אין צורך לחשב את הסתברות המשפט, כי היא זהה עבור כל המחלקות ואינה משנה את המקסימום. הציונים הם ציוני לוג להשוואה, ולא הסתברויות מנורמלות.</p>
-<p>המחלקה כוללת <code>fit</code> לאימון ו־<code>predict</code> לחיזוי. הפרמטר <code>alpha</code> קובע את עוצמת ההחלקה; <code>fit_prior</code> קובע אם ללמוד את שכיחות הרגשות מהאימון או להניח הסתברויות שוות. לכל פרמטר נקבע ערך אחד, ללא ניסויי כוונון.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<h3 align="right" dir="rtl" id="3.-%D7%9E%D7%99%D7%9E%D7%95%D7%A9-%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%94%D7%9C%D7%9E%D7%99%D7%93%D7%94:-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99-%D7%9E%D7%95%D7%9C%D7%98%D7%99%D7%A0%D7%95%D7%9E%D7%99" style="direction:rtl;text-align:right;line-height:1.8">3. מימוש אלגוריתם הלמידה: בייס נאיבי מולטינומי<a class="anchor-link" href="#3.-%D7%9E%D7%99%D7%9E%D7%95%D7%A9-%D7%90%D7%9C%D7%92%D7%95%D7%A8%D7%99%D7%AA%D7%9D-%D7%94%D7%9C%D7%9E%D7%99%D7%93%D7%94:-%D7%91%D7%99%D7%99%D7%A1-%D7%A0%D7%90%D7%99%D7%91%D7%99-%D7%9E%D7%95%D7%9C%D7%98%D7%99%D7%A0%D7%95%D7%9E%D7%99">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">בייס נאיבי מעריך לאיזה רגש מתאים המשפט על סמך המילים שמופיעות בו. לצורך החישוב הוא מניח אי־תלות בין המילים בהינתן הרגש. בשפה טבעית מילים תלויות זו בזו, ולכן זו הנחה מפשטת של המודל.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">במהלך האימון מחשבים את שכיחות המחלקה ואת שכיחות המילים בתוכה:</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">$$P(c)=\frac{N_c}{N}$$</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">$$P(w_j\mid c)=\frac{n_{cj}+\alpha}{\sum_k n_{ck}+\alpha V}$$</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">כאן $N_c$ הוא מספר משפטי האימון במחלקה, $N$ הוא מספר משפטי האימון הכולל, $n_{cj}$ הוא מספר הופעות המילה $j$ במחלקה, ו־$V$ הוא גודל אוצר המילים. החלקת לפלס עם $\alpha=1$ מונעת הסתברות אפס למילה שלא נצפתה במחלקה מסוימת.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">בחיזוי נבחר את המחלקה בעלת הציון הגבוה ביותר:</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">$$\widehat{c}=\arg\max_c\left[\log P(c)+\sum_j x_j\log P(w_j\mid c)\right]$$</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">החישוב נעשה בלוגריתמים: במקום להכפיל הסתברויות קטנות מאוד, מחברים את הלוגריתמים שלהן. כך נמנעת תת־זרימה מספרית. אין צורך לחשב את הסתברות המשפט, כי היא זהה עבור כל המחלקות ואינה משנה את המקסימום. הציונים הם ציוני לוג להשוואה, ולא הסתברויות מנורמלות.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">המחלקה כוללת <code dir="ltr">fit</code> לאימון ו־<code dir="ltr">predict</code> לחיזוי. הפרמטר <code dir="ltr">alpha</code> קובע את עוצמת ההחלקה; <code dir="ltr">fit_prior</code> קובע אם ללמוד את שכיחות הרגשות מהאימון או להניח הסתברויות שוות. לכל פרמטר נקבע ערך אחד, ללא ניסויי כוונון.</p>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c6ed7db0">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=5c3129a6">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8319,20 +8325,21 @@ body { background: #f4f6fa; }
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2f65a888">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e828ebb5">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<p><code>np.unique</code> ממפה את הרגשות למספרים, ו־<code>class_count</code> סופר את המשפטים בכל מחלקה. <code>feature_count</code> סוכם את הופעות המילים במשפטים של אותה מחלקה. לספירות מתווסף <code>alpha</code> לצורך החלקה. לאחר החלוקה בסכום הספירות המוחלקות של המחלקה, ההסתברויות נשמרות כלוגריתמים. בחיזוי, כפל המטריצות סוכם את תרומות המילים לכל מחלקה. לציון מתווסף לוגריתם ההסתברות המוקדמת, והמחלקה בעלת הציון הגבוה ביותר היא התחזית.</p>
-<h3 id="4.-%D7%90%D7%99%D7%9E%D7%95%D7%9F">4. אימון<a class="anchor-link" href="#4.-%D7%90%D7%99%D7%9E%D7%95%D7%9F">¶</a></h3><p>המודל אומן על כל 16,000 משפטי האימון, באמצעות אוצר המילים שנלמד מהם בלבד. שלושת המשפטים הראשונים והמאפיינים שלהם מוצגים בסעיף 2. האימון נעשה בתצורה הקבועה שנבחרה מראש, ללא חיפוש פרמטרים או שלב נוסף של בחירת מודל.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><code dir="ltr">np.unique</code> ממפה את הרגשות למספרים, ו־<code dir="ltr">class_count</code> סופר את המשפטים בכל מחלקה. <code dir="ltr">feature_count</code> סוכם את הופעות המילים במשפטים של אותה מחלקה. לספירות מתווסף <code dir="ltr">alpha</code> לצורך החלקה. לאחר החלוקה בסכום הספירות המוחלקות של המחלקה, ההסתברויות נשמרות כלוגריתמים. בחיזוי, כפל המטריצות סוכם את תרומות המילים לכל מחלקה. לציון מתווסף לוגריתם ההסתברות המוקדמת, והמחלקה בעלת הציון הגבוה ביותר היא התחזית.</p>
+<h3 align="right" dir="rtl" id="4.-%D7%90%D7%99%D7%9E%D7%95%D7%9F" style="direction:rtl;text-align:right;line-height:1.8">4. אימון<a class="anchor-link" href="#4.-%D7%90%D7%99%D7%9E%D7%95%D7%9F">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">המודל אומן על כל 16,000 משפטי האימון, באמצעות אוצר המילים שנלמד מהם בלבד. שלושת המשפטים הראשונים והמאפיינים שלהם מוצגים בסעיף 2. האימון נעשה בתצורה הקבועה שנבחרה מראש, ללא חיפוש פרמטרים או שלב נוסף של בחירת מודל.</p>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=628695d7">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=57618832">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8374,22 +8381,23 @@ body { background: #f4f6fa; }
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=7ee1b4ce">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=e726b718">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<h3 id="5.-%D7%97%D7%99%D7%96%D7%95%D7%99-%D7%95%D7%94%D7%A2%D7%A8%D7%9B%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%A2%D7%9C-%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%94%D7%91%D7%93%D7%99%D7%A7%D7%94">5. חיזוי והערכת איכות על נתוני הבדיקה<a class="anchor-link" href="#5.-%D7%97%D7%99%D7%96%D7%95%D7%99-%D7%95%D7%94%D7%A2%D7%A8%D7%9B%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%A2%D7%9C-%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%94%D7%91%D7%93%D7%99%D7%A7%D7%94">¶</a></h3><p>לאחר האימון, המודל מפיק תחזית לכל אחד מ־2,000 משפטי הבדיקה. אוצר המילים וההסתברויות שנלמדו נשארים קבועים. חמש התחזיות הראשונות מוצגות לצד התוויות האמיתיות.</p>
-<p>המדד הראשי הוא Macro-F1. מחשבים את שיעור התחזיות החיוביות הנכונות (Precision) ואת שיעור הדוגמאות החיוביות שאותרו (Recall) לכל מחלקה בתור המחלקה החיובית, ומהם את F1:</p>
-<p>$$F1_c=\frac{2\cdot Precision_c\cdot Recall_c}{Precision_c+Recall_c},\qquad MacroF1=\frac{1}{6}\sum_{c=1}^{6}F1_c$$</p>
-<p>הציון הסופי הוא ממוצע שווה של ציוני F1 בשש המחלקות. כך גם רגש שיש עבורו מעט דוגמאות מקבל אותו משקל כמו רגש נפוץ. כאשר אין תחזיות חיוביות, הקוד מחזיר 0 עבור מדד שאינו מוגדר. פירוט לפי מחלקה ומטריצת בלבול מאפשרים לראות באילו רגשות המודל מצליח ובאילו הוא טועה.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<h3 align="right" dir="rtl" id="5.-%D7%97%D7%99%D7%96%D7%95%D7%99-%D7%95%D7%94%D7%A2%D7%A8%D7%9B%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%A2%D7%9C-%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%94%D7%91%D7%93%D7%99%D7%A7%D7%94" style="direction:rtl;text-align:right;line-height:1.8">5. חיזוי והערכת איכות על נתוני הבדיקה<a class="anchor-link" href="#5.-%D7%97%D7%99%D7%96%D7%95%D7%99-%D7%95%D7%94%D7%A2%D7%A8%D7%9B%D7%AA-%D7%90%D7%99%D7%9B%D7%95%D7%AA-%D7%A2%D7%9C-%D7%A0%D7%AA%D7%95%D7%A0%D7%99-%D7%94%D7%91%D7%93%D7%99%D7%A7%D7%94">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">לאחר האימון, המודל מפיק תחזית לכל אחד מ־2,000 משפטי הבדיקה. אוצר המילים וההסתברויות שנלמדו נשארים קבועים. חמש התחזיות הראשונות מוצגות לצד התוויות האמיתיות.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">המדד הראשי הוא Macro-F1. מחשבים את שיעור התחזיות החיוביות הנכונות (Precision) ואת שיעור הדוגמאות החיוביות שאותרו (Recall) לכל מחלקה בתור המחלקה החיובית, ומהם את F1:</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">$$F1_c=\frac{2\cdot Precision_c\cdot Recall_c}{Precision_c+Recall_c},\qquad MacroF1=\frac{1}{6}\sum_{c=1}^{6}F1_c$$</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">הציון הסופי הוא ממוצע שווה של ציוני F1 בשש המחלקות. כך גם רגש שיש עבורו מעט דוגמאות מקבל אותו משקל כמו רגש נפוץ. כאשר אין תחזיות חיוביות, הקוד מחזיר 0 עבור מדד שאינו מוגדר. פירוט לפי מחלקה ומטריצת בלבול מאפשרים לראות באילו רגשות המודל מצליח ובאילו הוא טועה.</p>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=dce885f3">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=45efce30">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8462,20 +8470,21 @@ body { background: #f4f6fa; }
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=f7bda338">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=4558687a">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<div dir="rtl" lang="he" style="text-align:right;line-height:1.8">
-<h3 id="%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA-%D7%95%D7%9E%D7%92%D7%91%D7%9C%D7%95%D7%AA">תוצאות ומגבלות<a class="anchor-link" href="#%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA-%D7%95%D7%9E%D7%92%D7%91%D7%9C%D7%95%D7%AA">¶</a></h3><p>בהרצה התקבל Macro-F1 של 0.5568. ה־F1 הגבוה ביותר היה עבור שמחה (כ־0.8381), ואחריה עצב (כ־0.8239). עבור הפתעה התקבל F1 של 0: אף דוגמה של הרגש הזה לא זוהתה נכון. כל חמש התחזיות הראשונות היו נכונות. עם זאת, הציון של מחלקת ההפתעה מראה מדוע צריך להעריך את כל קבוצת הבדיקה ולבחון כל רגש בנפרד. במטריצת הבלבול השורות הן התוויות האמיתיות והעמודות הן התחזיות. הערכים באלכסון סופרים חיזויים נכונים.</p>
-<p>ספירת מילים אינה מתארת את סדר המילים או את ההקשר במשפט. המודל אינו מפרש שלילה ואירוניה, ולכן מילים דומות עשויות להוביל לאותה תחזית גם כשהמשמעות שונה. הנחת אי־התלות המותנית בין מילים מפשטת את החישוב, ומספר הדוגמאות הנמוך של רגשות נדירים מגביל את המידע שניתן ללמוד עליהם. לכל משפט יש תווית אחת, אף שהוא עשוי להביע כמה רגשות. ההערכה מוגבלת גם בשל 11 הטקסטים המשותפים לאימון ולבדיקה בחלוקה המקורית. התוצאות מדווחות עבור המודל הבסיסי שנבחר מראש. הפרמטרים לא שונו לאחר הבדיקה ולא בוצעו הרחבות בונוס.</p>
+<div align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8"><div align="right" dir="rtl" lang="he" style="direction:rtl;text-align:right;line-height:1.8">
+<h3 align="right" dir="rtl" id="%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA-%D7%95%D7%9E%D7%92%D7%91%D7%9C%D7%95%D7%AA" style="direction:rtl;text-align:right;line-height:1.8">תוצאות ומגבלות<a class="anchor-link" href="#%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA-%D7%95%D7%9E%D7%92%D7%91%D7%9C%D7%95%D7%AA">¶</a></h3><p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">בהרצה התקבל Macro-F1 של 0.5568. ה־F1 הגבוה ביותר היה עבור שמחה (כ־0.8381), ואחריה עצב (כ־0.8239). עבור הפתעה התקבל F1 של 0: אף דוגמה של הרגש הזה לא זוהתה נכון. כל חמש התחזיות הראשונות היו נכונות. עם זאת, הציון של מחלקת ההפתעה מראה מדוע צריך להעריך את כל קבוצת הבדיקה ולבחון כל רגש בנפרד. במטריצת הבלבול השורות הן התוויות האמיתיות והעמודות הן התחזיות. הערכים באלכסון סופרים חיזויים נכונים.</p>
+<p align="right" dir="rtl" style="direction:rtl;text-align:right;line-height:1.8">ספירת מילים אינה מתארת את סדר המילים או את ההקשר במשפט. המודל אינו מפרש שלילה ואירוניה, ולכן מילים דומות עשויות להוביל לאותה תחזית גם כשהמשמעות שונה. הנחת אי־התלות המותנית בין מילים מפשטת את החישוב, ומספר הדוגמאות הנמוך של רגשות נדירים מגביל את המידע שניתן ללמוד עליהם. לכל משפט יש תווית אחת, אף שהוא עשוי להביע כמה רגשות. ההערכה מוגבלת גם בשל 11 הטקסטים המשותפים לאימון ולבדיקה בחלוקה המקורית. התוצאות מדווחות עבור המודל הבסיסי שנבחר מראש. הפרמטרים לא שונו לאחר הבדיקה ולא בוצעו הרחבות בונוס.</p>
 </div>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=0644ac3d">
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=bb0838bf">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
